@@ -1,0 +1,14 @@
+{
+  "name": "ecommerce-dashboard-app", 
+  "version": "1.0.0",
+  "description": "Sample third-party app for testing WSO2 APIM OAuth integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.5.0",
+    "cors": "^2.8.5"
+  }
+}
